@@ -14,8 +14,8 @@ const Footer = () => {
       <div className="section-container">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           {/* Logo/Name */}
-          <div className="text-xl font-bold gradient-text">
-            Portfolio
+          <div className="text-2xl font-bold gradient-text tracking-tight">
+            sawftapp
           </div>
 
           {/* Social links */}
