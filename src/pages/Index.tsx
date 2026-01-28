@@ -1,14 +1,13 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
-import FeaturedProjects from "@/components/FeaturedProjects";
-import CaseStudy from "@/components/CaseStudy";
+import ProjectShowcase from "@/components/ProjectShowcase";
+import Testimonials from "@/components/Testimonials";
 import TechStack from "@/components/TechStack";
 import Process from "@/components/Process";
 import About from "@/components/About";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import { projects } from "@/data/projects";
 
 const Index = () => {
   return (
@@ -17,10 +16,8 @@ const Index = () => {
       <main>
         <Hero />
         <Stats />
-        <FeaturedProjects />
-        {projects.map((project, index) => (
-          <CaseStudy key={project.id} project={project} index={index} />
-        ))}
+        <ProjectShowcase />
+        <Testimonials />
         <TechStack />
         <Process />
         <About />

@@ -32,8 +32,8 @@ const Navbar = () => {
       <div className="section-container py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="text-xl font-bold gradient-text">
-            Portfolio
+          <a href="#" className="text-2xl font-bold gradient-text tracking-tight">
+            sawftapp
           </a>
 
           {/* Desktop navigation */}
